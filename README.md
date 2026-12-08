@@ -173,9 +173,7 @@ These projects have provided me with a foundation for approaching real-world mac
 
 ## AI Usage Statement<br>
 
-[Review and personalize this paragraph to reflect your actual AI usage before publishing.]<br>
-
-Throughout this course, I used generative AI as a supplementary learning resource to strengthen my understanding of machine learning concepts and support my programming activities. I used AI assistance to clarify technical concepts, understand Python syntax, explore alternative approaches to implementing algorithms, and troubleshoot programming errors. It helped me understand topics such as classification metrics, feature scaling, kernel functions, decision tree complexity, dimensionality reduction, neural network architectures, and text preprocessing. I also used AI guidance to improve my understanding of model evaluation, graphical representations, and the interpretation of experimental results. I reviewed the suggested solutions, examined the underlying logic, and checked the outputs against the requirements of the assignments. My objective in using generative AI was to improve my conceptual understanding, develop stronger programming skills, and become more confident in solving technical problems independently.<br>
+Throughout this course, I used Gemini AI Assistant as a supplementary learning resource to strengthen my understanding of machine learning concepts and support my programming activities. I used AI assistance to clarify technical concepts, understand Python syntax, explore alternative approaches to implementing algorithms, and troubleshoot programming errors. It helped me understand topics such as classification metrics, feature scaling, kernel functions, decision tree complexity, dimensionality reduction, neural network architectures, and text preprocessing. I also used Gemini AI guidance to improve my understanding of model evaluation, graphical representations, and the interpretation of experimental results. I reviewed the suggested solutions, examined the underlying logic, and checked the outputs against the requirements of the assignments. My objective in using Gemini AI was to improve my conceptual understanding, develop stronger programming skills, and become more confident in solving technical problems independently.<br>
 
 ## Projects Completed in This Course<br>
 
@@ -209,7 +207,7 @@ Text preprocessing, tokenization, Bag-of-Words representation, and SMS spam clas
 
 ## Link to the Project Notebooks<br>
 
-All seven completed projects, including the Word document, Google Colab notebooks, programming implementations, visualizations, and experimental results, are available in the Google Drive folder below.<br>
+All seven completed projects, Google Colab notebooks, programming implementations, visualizations, and experimental results, are available in the Google Drive folder below.<br>
 
 **[Access My Complete AI for Business Portfolio on Google Drive](https://drive.google.com/drive/folders/1jqi4_Pu8gz_fuen3VV4pG30uBqHY2HDP?usp=sharing)**<br>
 
